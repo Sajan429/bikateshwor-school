@@ -1,7 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Bikateshwor English Secondary School</title>
@@ -21,18 +24,21 @@
             line-height: 1.6;
         }
 
+
         /* ================= HEADER ================= */
 
         header {
             background: #0b3d91;
             color: white;
             padding: 12px 7%;
+
             display: flex;
             justify-content: space-between;
             align-items: center;
         }
 
-        /* Logo and School Name */
+
+        /* School Logo */
 
         .school-logo {
             display: flex;
@@ -43,28 +49,35 @@
         .school-logo img {
             width: 70px;
             height: 70px;
+
             object-fit: contain;
+
             background: white;
+
             border-radius: 50%;
+
             padding: 4px;
+
             display: block;
         }
 
         .school-info h1 {
             font-size: 22px;
-            margin-bottom: 2px;
         }
 
         .school-info p {
             font-size: 13px;
         }
 
+
         /* Navigation */
 
         nav a {
             color: white;
             text-decoration: none;
+
             margin-left: 20px;
+
             font-weight: bold;
         }
 
@@ -73,55 +86,194 @@
         }
 
 
-        /* ================= HERO ================= */
+
+        /* ================= SLIDESHOW ================= */
 
         .hero {
-            min-height: 500px;
+            padding: 0;
+        }
 
-            display: flex;
-            justify-content: center;
-            align-items: center;
+        .slider {
+            width: 100%;
+            height: 550px;
+
+            position: relative;
+
+            overflow: hidden;
+        }
+
+
+        /* Images */
+
+        .slide {
+            position: absolute;
+
+            width: 100%;
+            height: 100%;
+
+            opacity: 0;
+
+            transition: opacity 1s ease;
+        }
+
+        .slide.active {
+            opacity: 1;
+        }
+
+        .slide img {
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+        }
+
+
+        /* Dark overlay */
+
+        .slider::after {
+            content: "";
+
+            position: absolute;
+
+            inset: 0;
+
+            background: rgba(0, 40, 100, 0.55);
+
+            z-index: 1;
+        }
+
+
+        /* Hero text */
+
+        .hero-content {
+            position: absolute;
+
+            z-index: 2;
+
+            color: white;
 
             text-align: center;
 
-            padding: 40px 20px;
+            top: 50%;
+            left: 50%;
 
-            background:
-                linear-gradient(
-                    rgba(0, 50, 120, 0.75),
-                    rgba(0, 50, 120, 0.75)
-                ),
-                url("school.jpg");
+            transform: translate(-50%, -50%);
 
-            background-size: cover;
-            background-position: center;
-
-            color: white;
+            width: 90%;
         }
 
-        .hero h2 {
+        .hero-content h2 {
             font-size: 45px;
+
             margin-bottom: 15px;
         }
 
-        .hero p {
+        .hero-content p {
             font-size: 20px;
+
             margin-bottom: 25px;
         }
 
+
+        /* Button */
+
         .btn {
             display: inline-block;
+
             background: #ffd700;
+
             color: #111;
+
             padding: 12px 25px;
+
             text-decoration: none;
+
             border-radius: 5px;
+
             font-weight: bold;
         }
 
         .btn:hover {
             background: white;
         }
+
+
+        /* Previous / Next buttons */
+
+        .prev,
+        .next {
+            position: absolute;
+
+            top: 50%;
+
+            transform: translateY(-50%);
+
+            z-index: 3;
+
+            background: rgba(0, 0, 0, 0.5);
+
+            color: white;
+
+            border: none;
+
+            font-size: 30px;
+
+            padding: 10px 17px;
+
+            cursor: pointer;
+
+            border-radius: 5px;
+        }
+
+        .prev {
+            left: 20px;
+        }
+
+        .next {
+            right: 20px;
+        }
+
+        .prev:hover,
+        .next:hover {
+            background: rgba(0, 0, 0, 0.8);
+        }
+
+
+        /* Dots */
+
+        .dots {
+            position: absolute;
+
+            bottom: 20px;
+
+            left: 50%;
+
+            transform: translateX(-50%);
+
+            z-index: 3;
+        }
+
+        .dots span {
+            display: inline-block;
+
+            width: 12px;
+            height: 12px;
+
+            background: white;
+
+            border-radius: 50%;
+
+            margin: 5px;
+
+            cursor: pointer;
+
+            opacity: 0.6;
+        }
+
+        .dots span.active {
+            opacity: 1;
+        }
+
 
 
         /* ================= SECTIONS ================= */
@@ -132,11 +284,13 @@
 
         .title {
             text-align: center;
+
             margin-bottom: 35px;
         }
 
         .title h2 {
             color: #0b3d91;
+
             font-size: 30px;
         }
 
@@ -145,52 +299,67 @@
         }
 
 
+
         /* ================= ABOUT ================= */
 
         .about {
             background: white;
+
             text-align: center;
         }
 
         .about-content {
             max-width: 900px;
+
             margin: auto;
         }
+
 
 
         /* ================= CARDS ================= */
 
         .cards {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
             gap: 25px;
         }
 
         .card {
             background: white;
+
             padding: 30px;
+
             text-align: center;
+
             border-radius: 10px;
 
             box-shadow:
-                0 3px 12px rgba(0,0,0,0.08);
+                0 3px 12px
+                rgba(0,0,0,0.08);
         }
 
         .card h3 {
             color: #0b3d91;
+
             margin-bottom: 10px;
         }
 
         .icon {
             font-size: 40px;
+
             margin-bottom: 15px;
         }
+
 
 
         /* ================= ACHIEVEMENTS ================= */
 
         .achievement {
             background: #0b3d91;
+
             color: white;
         }
 
@@ -207,6 +376,7 @@
         }
 
 
+
         /* ================= NOTICE ================= */
 
         .notice {
@@ -215,13 +385,15 @@
 
         .notice-box {
             max-width: 900px;
+
             margin: auto;
         }
 
         .notice-item {
             padding: 18px;
 
-            border-left: 5px solid #0b3d91;
+            border-left:
+                5px solid #0b3d91;
 
             background: #f1f4fa;
 
@@ -235,10 +407,12 @@
         }
 
 
+
         /* ================= CONTACT ================= */
 
         .contact {
             text-align: center;
+
             background: #eef2f8;
         }
 
@@ -247,12 +421,16 @@
         }
 
 
+
         /* ================= FOOTER ================= */
 
         footer {
             background: #092f70;
+
             color: white;
+
             text-align: center;
+
             padding: 25px;
         }
 
@@ -261,12 +439,14 @@
         }
 
 
+
         /* ================= MOBILE ================= */
 
         @media (max-width: 768px) {
 
             header {
                 flex-direction: column;
+
                 text-align: center;
             }
 
@@ -280,16 +460,29 @@
 
             nav a {
                 margin: 5px;
+
                 display: inline-block;
+
                 font-size: 14px;
             }
 
-            .hero h2 {
-                font-size: 32px;
+            .slider {
+                height: 450px;
             }
 
-            .hero p {
+            .hero-content h2 {
+                font-size: 30px;
+            }
+
+            .hero-content p {
                 font-size: 17px;
+            }
+
+            .prev,
+            .next {
+                font-size: 20px;
+
+                padding: 8px 12px;
             }
 
             .cards {
@@ -299,13 +492,16 @@
             section {
                 padding: 45px 5%;
             }
+
         }
 
     </style>
+
 </head>
 
 
 <body>
+
 
 
     <!-- ================= HEADER ================= -->
@@ -314,7 +510,6 @@
 
         <div class="school-logo">
 
-            <!-- SCHOOL LOGO -->
             <img
                 src="logo.png.jpg"
                 alt="Bikateshwor English Secondary School Logo"
@@ -335,7 +530,7 @@
         </div>
 
 
-        <!-- NAVIGATION -->
+        <!-- Navigation -->
 
         <nav>
 
@@ -357,23 +552,113 @@
 
 
 
-    <!-- ================= HERO ================= -->
+    <!-- ================= SLIDESHOW ================= -->
 
     <section class="hero" id="home">
 
-        <div>
+        <div class="slider">
 
-            <h2>
-                Welcome to Bikateshwor English Secondary School
-            </h2>
 
-            <p>
-                Education with Skill
-            </p>
+            <!-- Slide 1 -->
 
-            <a href="#contact" class="btn">
-                Contact Us
-            </a>
+            <div class="slide active">
+
+                <img
+                    src="image1.jpg.jpg"
+                
+                >
+
+            </div>
+
+
+            <!-- Slide 2 -->
+
+            <div class="slide">
+
+                <img
+                    src="image2.jpg.jpg"
+
+                >
+
+            </div>
+
+
+            <!-- Slide 3 -->
+
+            <div class="slide">
+
+                <img
+                    src="image3.jpg.jpg"
+                    
+                >
+
+            </div>
+
+
+            
+
+            
+
+
+
+            <!-- Text on slideshow -->
+
+            <div class="hero-content">
+
+                <h2>
+                    Welcome to Bikateshwor English Secondary School
+                </h2>
+
+                <p>
+                    Education with Skill
+                </p>
+
+                <a
+                    href="#contact"
+                    class="btn"
+                >
+                    Contact Us
+                </a>
+
+            </div>
+
+
+
+            <!-- Previous Button -->
+
+            <button
+                class="prev"
+                onclick="changeSlide(-1)"
+            >
+                ❮
+            </button>
+
+
+            <!-- Next Button -->
+
+            <button
+                class="next"
+                onclick="changeSlide(1)"
+            >
+                ❯
+            </button>
+
+
+
+            <!-- Dots -->
+
+            <div class="dots">
+
+                <span onclick="currentSlide(0)"></span>
+
+                <span onclick="currentSlide(1)"></span>
+
+                <span onclick="currentSlide(2)"></span>
+
+                <span onclick="currentSlide(3)"></span>
+
+            </div>
+
 
         </div>
 
@@ -401,19 +686,27 @@
         <div class="about-content">
 
             <p>
-                Bikateshwor English Secondary School is committed
-                to providing quality education in a supportive and
-                student-friendly environment. Our school focuses on
-                academic excellence, practical skills, discipline,
-                creativity and overall personality development.
+
+                Bikateshwor English Secondary School
+                is committed to providing quality education
+                in a supportive and student-friendly environment.
+
+                Our school focuses on academic excellence,
+                practical skills, discipline, creativity and
+                overall personality development.
+
             </p>
+
 
             <br>
 
+
             <p>
-                We aim to prepare students with the knowledge and
-                skills required to become responsible and successful
-                members of society.
+
+                We aim to prepare students with the knowledge
+                and skills required to become responsible and
+                successful members of society.
+
             </p>
 
         </div>
@@ -433,7 +726,8 @@
             </h2>
 
             <p>
-                Quality education from early years to secondary level
+                Quality education from early years
+                to secondary level
             </p>
 
         </div>
@@ -453,8 +747,10 @@
                 </h3>
 
                 <p>
-                    Nursery, LKG and UKG with a focus on
-                    learning through fun and activities.
+
+                    Nursery, LKG and UKG with a focus
+                    on learning through fun and activities.
+
                 </p>
 
             </div>
@@ -472,8 +768,10 @@
                 </h3>
 
                 <p>
-                    Grade 1 to Grade 8 with strong academic
-                    foundations and practical learning.
+
+                    Grade 1 to Grade 8 with strong
+                    academic foundations and practical learning.
+
                 </p>
 
             </div>
@@ -491,8 +789,10 @@
                 </h3>
 
                 <p>
-                    Grade 9 and 10 with preparation for
-                    SEE and future academic opportunities.
+
+                    Grade 9 and 10 with preparation
+                    for SEE and future academic opportunities.
+
                 </p>
 
             </div>
@@ -505,7 +805,10 @@
 
     <!-- ================= ACHIEVEMENTS ================= -->
 
-    <section class="achievement" id="achievements">
+    <section
+        class="achievement"
+        id="achievements"
+    >
 
         <div class="title">
 
@@ -534,8 +837,10 @@
                 </h3>
 
                 <p>
-                    Strong academic performance and
-                    excellent SEE results.
+
+                    Strong academic performance
+                    and excellent SEE results.
+
                 </p>
 
             </div>
@@ -553,8 +858,10 @@
                 </h3>
 
                 <p>
+
                     Encouraging students to achieve
                     their highest potential.
+
                 </p>
 
             </div>
@@ -572,8 +879,10 @@
                 </h3>
 
                 <p>
-                    Students actively participate in
-                    sports and extracurricular activities.
+
+                    Students actively participate
+                    in sports and extracurricular activities.
+
                 </p>
 
             </div>
@@ -586,7 +895,10 @@
 
     <!-- ================= NOTICES ================= -->
 
-    <section class="notice" id="notice">
+    <section
+        class="notice"
+        id="notice"
+    >
 
         <div class="title">
 
@@ -640,8 +952,8 @@
                 </strong>
 
                 <p>
-                    Parents and students are requested to
-                    regularly check school notices.
+                    Parents and students are requested
+                    to regularly check school notices.
                 </p>
 
             </div>
@@ -654,7 +966,10 @@
 
     <!-- ================= CONTACT ================= -->
 
-    <section class="contact" id="contact">
+    <section
+        class="contact"
+        id="contact"
+    >
 
         <div class="title">
 
@@ -676,21 +991,33 @@
             </strong>
         </p>
 
+
         <p>
-            📍 Banepa-13, Bhainsepati, Kavrepalanchok, Nepal
+            📍 Banepa-13, Bhainsepati,
+            Kavrepalanchok, Nepal
         </p>
+
 
         <p>
             📞 Phone: 011-66097 / 9841975761
         </p>
 
+
         <p>
             📧 Email: besschool1222@gmail.com
         </p>
 
+
         <br>
 
-        <a href="https://www.facebook.com/BesEngSS" class="btn">
+
+        <!-- Facebook -->
+
+        <a
+            href="https://www.facebook.com/YOUR-FACEBOOK-PAGE"
+            class="btn"
+            target="_blank"
+        >
             Visit Our Facebook Page
         </a>
 
@@ -713,5 +1040,93 @@
     </footer>
 
 
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+
+        let slideIndex = 0;
+
+        const slides =
+            document.querySelectorAll(".slide");
+
+        const dots =
+            document.querySelectorAll(".dots span");
+
+
+        function showSlide(index) {
+
+            if (index >= slides.length) {
+                slideIndex = 0;
+            }
+
+            if (index < 0) {
+                slideIndex = slides.length - 1;
+            }
+
+
+            slides.forEach(function(slide) {
+
+                slide.classList.remove("active");
+
+            });
+
+
+            dots.forEach(function(dot) {
+
+                dot.classList.remove("active");
+
+            });
+
+
+            slides[slideIndex]
+                .classList.add("active");
+
+
+            dots[slideIndex]
+                .classList.add("active");
+
+        }
+
+
+        function changeSlide(direction) {
+
+            slideIndex =
+                slideIndex + direction;
+
+            showSlide(slideIndex);
+
+        }
+
+
+        function currentSlide(index) {
+
+            slideIndex = index;
+
+            showSlide(slideIndex);
+
+        }
+
+
+        /* Automatic slideshow */
+
+        setInterval(function() {
+
+            slideIndex++;
+
+            showSlide(slideIndex);
+
+        }, 4000);
+
+
+        /* Show first slide */
+
+        showSlide(slideIndex);
+
+    </script>
+
+
 </body>
+
 </html>
+```
