@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bikateshwor English Secondary School</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f7fb;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        /* ================= HEADER ================= */
+
+        header {
+            background: #0b3d91;
+            color: white;
+            padding: 12px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Logo and School Name */
+
+        .school-logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .school-logo img {
+            width: 70px;
+            height: 70px;
+            object-fit: contain;
+            background: white;
+            border-radius: 50%;
+            padding: 4px;
+            display: block;
+        }
+
+        .school-info h1 {
+            font-size: 22px;
+            margin-bottom: 2px;
+        }
+
+        .school-info p {
+            font-size: 13px;
+        }
+
+        /* Navigation */
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+
+        /* ================= HERO ================= */
+
+        .hero {
+            min-height: 500px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+
+            padding: 40px 20px;
+
+            background:
+                linear-gradient(
+                    rgba(0, 50, 120, 0.75),
+                    rgba(0, 50, 120, 0.75)
+                ),
+                url("school.jpg");
+
+            background-size: cover;
+            background-position: center;
+
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ffd700;
+            color: #111;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: white;
+        }
+
+
+        /* ================= SECTIONS ================= */
+
+        section {
+            padding: 60px 7%;
+        }
+
+        .title {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .title h2 {
+            color: #0b3d91;
+            font-size: 30px;
+        }
+
+        .title p {
+            color: #666;
+        }
+
+
+        /* ================= ABOUT ================= */
+
+        .about {
+            background: white;
+            text-align: center;
+        }
+
+        .about-content {
+            max-width: 900px;
+            margin: auto;
+        }
+
+
+        /* ================= CARDS ================= */
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 10px;
+
+            box-shadow:
+                0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .card h3 {
+            color: #0b3d91;
+            margin-bottom: 10px;
+        }
+
+        .icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+
+        /* ================= ACHIEVEMENTS ================= */
+
+        .achievement {
+            background: #0b3d91;
+            color: white;
+        }
+
+        .achievement .title h2 {
+            color: white;
+        }
+
+        .achievement .title p {
+            color: white;
+        }
+
+        .achievement .card h3 {
+            color: #0b3d91;
+        }
+
+
+        /* ================= NOTICE ================= */
+
+        .notice {
+            background: white;
+        }
+
+        .notice-box {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .notice-item {
+            padding: 18px;
+
+            border-left: 5px solid #0b3d91;
+
+            background: #f1f4fa;
+
+            margin-bottom: 15px;
+
+            border-radius: 5px;
+        }
+
+        .notice-item strong {
+            color: #0b3d91;
+        }
+
+
+        /* ================= CONTACT ================= */
+
+        .contact {
+            text-align: center;
+            background: #eef2f8;
+        }
+
+        .contact p {
+            margin: 10px;
+        }
+
+
+        /* ================= FOOTER ================= */
+
+        footer {
+            background: #092f70;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+
+        /* ================= MOBILE ================= */
+
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .school-logo {
+                flex-direction: column;
+            }
+
+            nav {
+                margin-top: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+                display: inline-block;
+                font-size: 14px;
+            }
+
+            .hero h2 {
+                font-size: 32px;
+            }
+
+            .hero p {
+                font-size: 17px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 45px 5%;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="school-logo">
+
+            <!-- SCHOOL LOGO -->
+            <img
+                src="logo.png.jpg"
+                alt="Bikateshwor English Secondary School Logo"
+            >
+
+            <div class="school-info">
+
+                <h1>
+                    Bikateshwor English Secondary School
+                </h1>
+
+                <p>
+                    Always Committed to Quality Education
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav>
+
+            <a href="#home">Home</a>
+
+            <a href="#about">About</a>
+
+            <a href="#academics">Academics</a>
+
+            <a href="#achievements">Achievements</a>
+
+            <a href="#notice">Notices</a>
+
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero" id="home">
+
+        <div>
+
+            <h2>
+                Welcome to Bikateshwor English Secondary School
+            </h2>
+
+            <p>
+                Education with Skill
+            </p>
+
+            <a href="#contact" class="btn">
+                Contact Us
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= ABOUT ================= -->
+
+    <section class="about" id="about">
+
+        <div class="title">
+
+            <h2>
+                About Our School
+            </h2>
+
+            <p>
+                Building knowledge, skills and character
+            </p>
+
+        </div>
+
+
+        <div class="about-content">
+
+            <p>
+                Bikateshwor English Secondary School is committed
+                to providing quality education in a supportive and
+                student-friendly environment. Our school focuses on
+                academic excellence, practical skills, discipline,
+                creativity and overall personality development.
+            </p>
+
+            <br>
+
+            <p>
+                We aim to prepare students with the knowledge and
+                skills required to become responsible and successful
+                members of society.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= ACADEMICS ================= -->
+
+    <section id="academics">
+
+        <div class="title">
+
+            <h2>
+                Our Academics
+            </h2>
+
+            <p>
+                Quality education from early years to secondary level
+            </p>
+
+        </div>
+
+
+        <div class="cards">
+
+
+            <div class="card">
+
+                <div class="icon">
+                    🧒
+                </div>
+
+                <h3>
+                    Early Childhood
+                </h3>
+
+                <p>
+                    Nursery, LKG and UKG with a focus on
+                    learning through fun and activities.
+                </p>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <div class="icon">
+                    📚
+                </div>
+
+                <h3>
+                    Basic Level
+                </h3>
+
+                <p>
+                    Grade 1 to Grade 8 with strong academic
+                    foundations and practical learning.
+                </p>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <div class="icon">
+                    🎓
+                </div>
+
+                <h3>
+                    Secondary Level
+                </h3>
+
+                <p>
+                    Grade 9 and 10 with preparation for
+                    SEE and future academic opportunities.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= ACHIEVEMENTS ================= -->
+
+    <section class="achievement" id="achievements">
+
+        <div class="title">
+
+            <h2>
+                Our Achievements
+            </h2>
+
+            <p>
+                Celebrating the success of our students
+            </p>
+
+        </div>
+
+
+        <div class="cards">
+
+
+            <div class="card">
+
+                <div class="icon">
+                    🏆
+                </div>
+
+                <h3>
+                    Excellent Results
+                </h3>
+
+                <p>
+                    Strong academic performance and
+                    excellent SEE results.
+                </p>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <div class="icon">
+                    ⭐
+                </div>
+
+                <h3>
+                    Student Excellence
+                </h3>
+
+                <p>
+                    Encouraging students to achieve
+                    their highest potential.
+                </p>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <div class="icon">
+                    ⚽
+                </div>
+
+                <h3>
+                    Sports & Activities
+                </h3>
+
+                <p>
+                    Students actively participate in
+                    sports and extracurricular activities.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= NOTICES ================= -->
+
+    <section class="notice" id="notice">
+
+        <div class="title">
+
+            <h2>
+                Latest Notices
+            </h2>
+
+            <p>
+                School announcements and important information
+            </p>
+
+        </div>
+
+
+        <div class="notice-box">
+
+
+            <div class="notice-item">
+
+                <strong>
+                    📢 Admission Open
+                </strong>
+
+                <p>
+                    Admission is open for the new academic session.
+                </p>
+
+            </div>
+
+
+
+            <div class="notice-item">
+
+                <strong>
+                    📅 School Events
+                </strong>
+
+                <p>
+                    Follow our Facebook page for upcoming
+                    school events and activities.
+                </p>
+
+            </div>
+
+
+
+            <div class="notice-item">
+
+                <strong>
+                    📚 Important Announcement
+                </strong>
+
+                <p>
+                    Parents and students are requested to
+                    regularly check school notices.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= CONTACT ================= -->
+
+    <section class="contact" id="contact">
+
+        <div class="title">
+
+            <h2>
+                Contact Us
+            </h2>
+
+            <p>
+                We would love to hear from you
+            </p>
+
+        </div>
+
+
+        <p>
+            🏫
+            <strong>
+                Bikateshwor English Secondary School
+            </strong>
+        </p>
+
+        <p>
+            📍 Banepa-13, Bhainsepati, Kavrepalanchok, Nepal
+        </p>
+
+        <p>
+            📞 Phone: 011-66097 / 9841975761
+        </p>
+
+        <p>
+            📧 Email: besschool1222@gmail.com
+        </p>
+
+        <br>
+
+        <a href="https://www.facebook.com/BesEngSS" class="btn">
+            Visit Our Facebook Page
+        </a>
+
+    </section>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            © 2026 Bikateshwor English Secondary School
+        </p>
+
+        <p>
+            Always Committed to Quality Education
+        </p>
+
+    </footer>
+
+
+</body>
+</html>
